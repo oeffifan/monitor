@@ -1,0 +1,15 @@
+{
+  "name": "abfahrtsmonitor",
+  "version": "1.0.0",
+  "description": "Echtzeit-Abfahrtsmonitor für Wiener Öffi-Haltestellen, optimiert für große Bildschirme",
+  "private": true,
+  "license": "MIT",
+  "main": "server.js",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "demo": "DEMO=1 node server.js",
+    "test": "node --test test/*.test.js",
+    "screenshots": "node scripts/screenshots.js"
+  }
+}

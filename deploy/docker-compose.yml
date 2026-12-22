@@ -1,0 +1,11 @@
+# Abfahrtsmonitor als Container, z. B. auf einem Server im Firmennetz:
+#   docker compose -f deploy/docker-compose.yml up -d
+# Danach im TV-Browser http://<server>:8080/?setup öffnen.
+services:
+  abfahrtsmonitor:
+    build: ..
+    image: abfahrtsmonitor:latest
+    container_name: abfahrtsmonitor
+    restart: unless-stopped
+    ports:
+      - "8080:8080"

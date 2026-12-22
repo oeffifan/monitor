@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1117">
+  <meta name="robots" content="noindex">
+  <title>Abfahrtsmonitor</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-dark">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></symbol>
+    <symbol id="i-wheel" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="11" cy="3.6" r="2.1"/><path d="M9.4 7.2h2.6l.4 4.3h4.1l2.9 6.1 1.6-.7.8 1.7-3.4 1.5-2.9-6.2h-4.9a1.6 1.6 0 0 1-1.6-1.5Z"/><path d="M7.6 10.4l.3 2.1a4.6 4.6 0 1 0 6.7 5.2l1.5 1.4a6.6 6.6 0 1 1-8.5-8.7Z"/></g></symbol>
+    <symbol id="i-warn" viewBox="0 0 24 24"><path fill="currentColor" d="M13.7 3.1 22.6 19a2 2 0 0 1-1.7 3H3.1a2 2 0 0 1-1.7-3l8.9-15.9a2 2 0 0 1 3.4 0Z"/><path fill="#111" d="M10.8 9h2.4l-.4 6.5h-1.6Zm1.2 8.2a1.4 1.4 0 1 1 0 2.8 1.4 1.4 0 0 1 0-2.8Z"/></symbol>
+    <symbol id="i-lift" viewBox="0 0 24 24"><g fill="currentColor"><path d="M4 2h16a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm0 2v16h16V4Z"/><circle cx="12" cy="7.5" r="1.8"/><path d="M9.6 10h4.8l.6 5h-1.5l-.5 4h-2l-.5-4H9Z"/></g></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/><path fill="#111" d="M10.8 10h2.4v8h-2.4Zm1.2-4.2a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/><path fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m7.5 12.3 3 3 6-6.3"/></symbol>
+    <symbol id="i-live" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 19a14 14 0 0 1 0-14"/><path d="M8.6 15.6a8.6 8.6 0 0 1 0-7.2"/></g><circle cx="13.5" cy="12" r="2.6" fill="currentColor"/></symbol>
+    <symbol id="i-jam" viewBox="0 0 24 24"><g fill="currentColor"><path d="M5 11 6.6 6.4A2 2 0 0 1 8.5 5h7a2 2 0 0 1 1.9 1.4L19 11a2 2 0 0 1 1 1.7V18h-2v2h-2.5v-2h-7v2H6v-2H4v-5.3A2 2 0 0 1 5 11Zm2.2 0h9.6l-1.3-3.8h-7ZM7 13.5a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6Zm10 0a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6Z"/></g></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><path fill="currentColor" d="m19.4 13 .1-1-.1-1 2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.3 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11l-.1 1 .1 1-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.3 2.6h4l.3-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5ZM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Z" transform="translate(-1 0)"/></symbol>
+    <symbol id="i-ice" viewBox="0 0 24 24"><path fill="#BFE6FF" d="M12 2.5 20.5 7v10L12 21.5 3.5 17V7Z"/><path fill="#7CC8F2" d="M12 12v9.5L3.5 17V7Z"/><path fill="#4FA9E0" d="M12 12v9.5l8.5-4.5V7Z"/><path fill="#fff" opacity=".9" d="m6.2 8.3 2.4-1.2.8.5-2.4 1.2Z"/><path fill="none" stroke="#2C86C9" stroke-width="1.2" stroke-linejoin="round" d="M12 2.5 20.5 7v10L12 21.5 3.5 17V7Zm0 9.5L3.5 7M12 12l8.5-5M12 12v9.5"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16.5V12l1.8-4.6A2 2 0 0 1 7.7 6h8.6a2 2 0 0 1 1.9 1.4L20 12v4.5a1 1 0 0 1-1 1h-1M6 17.5H5a1 1 0 0 1-1-1M4.5 12h15M9 17.5h6"/><circle cx="7.5" cy="17.5" r="1.6"/><circle cx="16.5" cy="17.5" r="1.6"/></g></symbol>
+    <symbol id="i-bike" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="16.5" r="3.6"/><circle cx="18.5" cy="16.5" r="3.6"/><path d="M5.5 16.5 9.2 9h7.3l2 7.5M9.2 9 12 16.5h-6.5M12 16.5l4.5-7.5M8 6h3M15 6.2h2.6l-1.1 2.8"/></g></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 2 4.5 13.5h6L9.5 22l9-11.5h-6Z"/></symbol>
+    <symbol id="i-rt" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M4 13a7 7 0 0 1 7 7"/><path d="M4 5a15 15 0 0 1 15 15"/></g></symbol>
+    <symbol id="i-walk" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="13" cy="4" r="2.2"/><path d="m9.6 8.2 3.1-1.3c.9-.4 1.9 0 2.4.8l1.4 2.6 2.6 1.2-.8 1.7-3.1-1.4-.9-1.6-1 4.1 2.6 2.7.9 5.2-1.9.3-.8-4.5-2.6-2.5-1 4.2-4.6 2.6-1-1.7 3.9-2.1 1.8-7.4-1.2.5-.8 2.9-1.9-.5 1.1-3.8Z"/></g></symbol>
+    <symbol id="i-w-sun" viewBox="0 0 24 24"><g fill="none" stroke="#FFC53D" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5" fill="#FFC53D"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></symbol>
+    <symbol id="i-w-moon" viewBox="0 0 24 24"><path fill="#C9D4F2" d="M15.5 3a8.5 8.5 0 1 0 5.4 15A9 9 0 0 1 15.5 3Z"/></symbol>
+    <symbol id="i-w-partly" viewBox="0 0 24 24"><circle cx="9" cy="9" r="4" fill="#FFC53D"/><path fill="#DDE3EC" d="M8 20a4 4 0 0 1-.4-8 5.5 5.5 0 0 1 10.6 1.5A3.3 3.3 0 0 1 18 20Z"/></symbol>
+    <symbol id="i-w-cloud" viewBox="0 0 24 24"><path fill="#C3CBD8" d="M7 19a4.5 4.5 0 0 1-.5-9 6 6 0 0 1 11.6 1.6A3.7 3.7 0 0 1 17.5 19Z"/></symbol>
+    <symbol id="i-w-rain" viewBox="0 0 24 24"><path fill="#C3CBD8" d="M7 15a4.5 4.5 0 0 1-.5-9 6 6 0 0 1 11.6 1.6A3.7 3.7 0 0 1 17.5 15Z"/><path fill="none" stroke="#4FA9E0" stroke-width="2" stroke-linecap="round" d="m8 17.5-1 3M12.5 17.5l-1 3M17 17.5l-1 3"/></symbol>
+    <symbol id="i-w-snow" viewBox="0 0 24 24"><path fill="#C3CBD8" d="M7 15a4.5 4.5 0 0 1-.5-9 6 6 0 0 1 11.6 1.6A3.7 3.7 0 0 1 17.5 15Z"/><g fill="#fff" stroke="#9FB3C8" stroke-width=".6"><circle cx="8" cy="19" r="1.4"/><circle cx="12.5" cy="20.5" r="1.4"/><circle cx="17" cy="19" r="1.4"/></g></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M12 3v18"/><path d="M4.2 7.5l15.6 9"/><path d="M4.2 16.5l15.6-9"/></g></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></g></symbol>
+  </svg>
+
+  <!-- ============================== MONITOR ============================== -->
+  <main id="monitor" class="monitor" hidden>
+    <div id="map" class="map-bg" aria-hidden="true"></div>
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark"><svg><use href="#i-pin"/></svg></span>
+        <h1 id="title" class="brand-title">Abfahrtsmonitor</h1>
+      </div>
+      <div class="status" id="status" hidden></div>
+      <div class="weather" id="weather" hidden></div>
+      <div class="brand-logo" id="logo-box" hidden><img id="logo" alt=""></div>
+      <div class="clock">
+        <span id="date" class="clock-date"></span>
+        <span id="time" class="clock-time">--:--</span>
+      </div>
+    </header>
+
+    <section id="boards" class="boards" aria-label="Abfahrten"></section>
+
+    <footer id="alerts" class="alerts" hidden>
+      <div class="alert-icon" id="alert-icon"></div>
+      <div class="alert-body">
+        <div class="alert-head">
+          <span class="alert-lines" id="alert-lines"></span>
+          <span class="alert-title" id="alert-title"></span>
+        </div>
+        <p class="alert-text" id="alert-text"></p>
+      </div>
+      <div class="alert-pager" id="alert-pager"></div>
+    </footer>
+
+    <div class="credits">Echtzeitdaten: Wiener Linien Open Data (CC BY 4.0) · kein offizielles Produkt der Wiener Linien<span id="bike-credit" hidden> · Räder: WienMobil Rad / nextbike (GBFS)</span><span id="car-credit" hidden> · WienMobil Auto Standorte: Wiener Linien / Mobilitätsdaten Österreich</span><span id="weather-credit"> · Wetter: GeoSphere Austria (CC BY 4.0)</span><span id="map-credit" hidden> · Karte: basemap.at (CC BY 4.0)</span><span id="demo-flag"></span></div>
+    <button class="fab" id="open-setup" title="Einstellungen (Taste S)" aria-label="Einstellungen"><svg aria-hidden="true"><use href="#i-gear"/></svg></button>
+  </main>
+
+  <!-- =============================== SETUP =============================== -->
+  <main id="setup" class="setup" hidden>
+    <aside class="preview-pane" aria-label="Vorschau">
+      <div class="preview-head"><span>Vorschau</span><span class="hint">ändert sich mit jeder Einstellung</span></div>
+      <div class="preview-box" id="preview-box">
+        <iframe id="cfg-preview" title="Vorschau des Monitors" tabindex="-1" aria-hidden="true"></iframe>
+        <div class="preview-empty" id="preview-empty">Haltestelle hinzufügen, um die Vorschau zu sehen</div>
+      </div>
+    </aside>
+    <div class="setup-card">
+      <header class="setup-head">
+        <span class="brand-mark"><svg><use href="#i-pin"/></svg></span>
+        <div>
+          <h1>Abfahrtsmonitor einrichten</h1>
+          <p>Einmal einrichten, dann läuft der Monitor selbstständig mit Echtzeitdaten und Störungsmeldungen.</p>
+        </div>
+      </header>
+
+      <div class="field">
+        <label for="cfg-title">Titel in der Kopfzeile</label>
+        <input id="cfg-title" type="text" maxlength="40" placeholder="z. B. Büro Landstraße">
+      </div>
+
+      <div class="field">
+        <label for="cfg-logo">Logo in der Kopfzeile (optional)</label>
+        <input id="cfg-logo" type="text" maxlength="300" placeholder="z. B. brand/logo.svg oder https://…/logo.svg">
+        <p class="hint">Bilddatei in den Ordner <code>public/brand/</code> legen und hier den Dateinamen eintragen. Leer lassen für kein Logo.</p>
+      </div>
+
+      <fieldset class="field brand-ci">
+        <legend>Firmen-Design (Corporate Identity, optional)</legend>
+        <div class="ci-row">
+          <label class="inline"><input id="cfg-ac-on" type="checkbox"> Eigene Akzentfarbe</label>
+          <input id="cfg-ac" type="color" value="#e2001a" aria-label="Akzentfarbe">
+          <span class="hint">Streifen, Linien unter den Haltestellen, Symbole</span>
+        </div>
+        <div class="ci-row">
+          <label class="inline"><input id="cfg-tb-on" type="checkbox"> Eigene Farbe der Kopfzeile</label>
+          <input id="cfg-tb" type="color" value="#2b3038" aria-label="Farbe der Kopfzeile">
+          <span class="hint">Textfarbe wird automatisch lesbar gewählt</span>
+        </div>
+        <div class="ci-row">
+          <label for="cfg-fn">Schrift</label>
+          <select id="cfg-fn"><option value="">Standard (Inter)</option><option value="system">Systemschrift</option><option value="arial">Arial / Helvetica</option><option value="verdana">Verdana</option><option value="georgia">Georgia (Serifen)</option><option value="brand">Eigene Firmenschrift (brand/font.woff2)</option></select>
+        </div>
+        <p class="hint">Eigene Schrift als <code>public/brand/font.woff2</code> ablegen. Linienfarben der Wiener Linien bleiben immer unverändert.</p>
+      </fieldset>
+
+      <div class="field">
+        <label for="cfg-search">Haltestellen</label>
+        <div class="search">
+          <svg class="search-icon" aria-hidden="true"><use href="#i-search"/></svg>
+          <input id="cfg-search" type="search" autocomplete="off" aria-controls="cfg-results" placeholder="Haltestelle suchen, z. B. Karlsplatz">
+          <ul id="cfg-results" class="search-results" role="listbox" hidden></ul>
+        </div>
+        <ol id="cfg-stations" class="station-list"></ol>
+        <p class="hint" id="cfg-empty">Noch keine Haltestelle gewählt. Du kannst mehrere hinzufügen.</p>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="cfg-count">Abfahrten pro Zeile</label>
+          <select id="cfg-count"><option value="1">1</option><option value="2">2</option><option value="3" selected>3</option></select>
+        </div>
+        <div class="field">
+          <label for="cfg-sort">Sortierung</label>
+          <select id="cfg-sort"><option value="line">nach Linie</option><option value="time">nach Abfahrt</option></select>
+        </div>
+        <div class="field">
+          <label for="cfg-scale">Schriftgröße</label>
+          <select id="cfg-scale"><option value="0.85">Klein</option><option value="1" selected>Normal</option><option value="1.15">Groß (blättert bei Bedarf)</option><option value="1.3">Sehr groß (blättert bei Bedarf)</option></select>
+        </div>
+        <div class="field">
+          <label for="cfg-theme">Darstellung</label>
+          <select id="cfg-theme"><option value="dark">Dunkel</option><option value="light">Hell</option><option value="contrast">Hoher Kontrast</option><option value="auto">Automatisch (Tag/Nacht)</option></select>
+        </div>
+        <div class="field">
+          <label for="cfg-mx">Nächste Abfahrt</label>
+          <select id="cfg-mx"><option value="0" selected>beliebig</option><option value="10">bis 10 Min.</option><option value="15">bis 15 Min.</option><option value="20">bis 20 Min.</option><option value="30">bis 30 Min.</option><option value="45">bis 45 Min.</option><option value="60">bis 60 Min.</option><option value="90">bis 90 Min.</option><option value="120">bis 120 Min.</option></select>
+        </div>
+        <div class="field">
+          <label for="cfg-ln">Sprache</label>
+          <select id="cfg-ln"><option value="de">Deutsch</option><option value="en">English</option><option value="both">Deutsch + English abwechselnd</option></select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Standort des Bildschirms (optional)</label>
+        <p class="hint">Auf die Karte klicken oder „Mein Standort“ wählen. Der Monitor zeigt dann „Sie sind hier“ auf der Karte und den Fußweg zu jeder Haltestelle.</p>
+        <div id="cfg-here-map" class="here-map"></div>
+        <div class="here-actions">
+          <label class="inline"><input id="cfg-go" type="checkbox" checked> „Jetzt losgehen“-Hinweis</label>
+          <label class="inline"><input id="cfg-um" type="checkbox" checked> Nicht mehr erreichbare Abfahrten ausgegraut zeigen</label>
+          <label class="inline">Zusätzliche Gehzeit
+            <select id="cfg-wx"><option value="0">keine</option><option value="2">+2 Min.</option><option value="5">+5 Min.</option><option value="10">+10 Min.</option></select>
+          </label>
+        </div>
+        <div class="here-actions">
+          <button class="btn ghost" id="cfg-here-locate" type="button">Mein Standort</button>
+          <button class="btn ghost" id="cfg-here-clear" type="button">Entfernen</button>
+          <span class="hint" id="cfg-here-info">Kein Standort gesetzt</span>
+        </div>
+      </div>
+
+      <div class="field checks">
+        <label><input id="cfg-xl" type="checkbox"> Großanzeige: nur Abfahrten, bildschirmfüllend (ohne Karte, Räder und Autos)</label>
+        <label><input id="cfg-sv" type="checkbox"> Einfache Ansicht: nur die nächste Abfahrt je Richtung, extra groß</label>
+        <label><input id="cfg-weather" type="checkbox" checked> Wetter und Regenhinweis in der Kopfzeile (GeoSphere Austria)</label>
+        <label><input id="cfg-alerts" type="checkbox" checked> Störungsmeldungen anzeigen</label>
+        <label><input id="cfg-ok" type="checkbox" checked> „Alle Linien planmäßig“ anzeigen, wenn keine Störung vorliegt</label>
+        <label><input id="cfg-lifts" type="checkbox" checked> Aufzugs- und Rolltreppeninfos anzeigen</label>
+        <label><input id="cfg-map" type="checkbox" checked> Karte mit den Haltestellen im Hintergrund anzeigen (basemap.at, kostenlos)</label>
+        <label><input id="cfg-bikes" type="checkbox" checked> WienMobil Rad Stationen in der Nähe mit freien Rädern anzeigen</label>
+        <label><input id="cfg-cars" type="checkbox"> WienMobil Auto Standort in der Nähe anzeigen (nur Standort, freie Autos sind nicht als offene Daten verfügbar)</label>
+        <label><input id="cfg-cols" type="checkbox"> Haltestellen nebeneinander statt automatisch</label>
+      </div>
+
+      <footer class="setup-foot">
+        <div class="link-box">
+          <span>Link für dieses Setup (z. B. für den TV-Browser):</span>
+          <code id="cfg-link"></code>
+          <button class="btn ghost" id="cfg-copy" type="button">Link kopieren</button>
+        </div>
+        <div class="actions">
+          <button class="btn ghost" id="cfg-cancel" type="button">Abbrechen</button>
+          <button class="btn primary" id="cfg-save" type="button">Monitor starten</button>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="lines.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

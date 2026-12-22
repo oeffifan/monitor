@@ -1,0 +1,1506 @@
+{
+ "data": {
+  "monitors": [
+   {
+    "locationStop": {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       16.3986,
+       48.1937
+      ]
+     },
+     "properties": {
+      "name": "60201104",
+      "title": "Schlachthausgasse",
+      "municipality": "Wien",
+      "municipalityId": 90000,
+      "type": "stop",
+      "coordName": "WGS84",
+      "attributes": {
+       "rbl": 4931
+      }
+     }
+    },
+    "lines": [
+     {
+      "name": "U3",
+      "towards": "Ottakring",
+      "direction": "H",
+      "richtungsId": "1",
+      "barrierFree": true,
+      "realtimeSupported": true,
+      "trafficjam": false,
+      "type": "ptMetro",
+      "departures": {
+       "departure": [
+        {
+         "departureTime": {
+          "countdown": 0
+         },
+         "_delay": 2,
+         "vehicle": {
+          "name": "U3",
+          "towards": "Ottakring",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptMetro"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 4
+         },
+         "_delay": 2
+        },
+        {
+         "departureTime": {
+          "countdown": 9
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 13
+         }
+        }
+       ]
+      },
+      "platform": "1"
+     }
+    ],
+    "refTrafficInfoNames": [
+     "demo-u3-1"
+    ]
+   },
+   {
+    "locationStop": {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       16.3986,
+       48.1937
+      ]
+     },
+     "properties": {
+      "name": "60201104",
+      "title": "Schlachthausgasse",
+      "municipality": "Wien",
+      "municipalityId": 90000,
+      "type": "stop",
+      "coordName": "WGS84",
+      "attributes": {
+       "rbl": 4932
+      }
+     }
+    },
+    "lines": [
+     {
+      "name": "U3",
+      "towards": "Simmering",
+      "direction": "R",
+      "richtungsId": "2",
+      "barrierFree": true,
+      "realtimeSupported": true,
+      "trafficjam": false,
+      "type": "ptMetro",
+      "departures": {
+       "departure": [
+        {
+         "departureTime": {
+          "countdown": 0
+         },
+         "_delay": 3,
+         "vehicle": {
+          "name": "U3",
+          "towards": "Simmering",
+          "direction": "R",
+          "richtungsId": "2",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptMetro"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 2
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 6
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 10
+         }
+        }
+       ]
+      },
+      "platform": "2"
+     }
+    ],
+    "refTrafficInfoNames": [
+     "demo-u3-1",
+     "demo-lift-1"
+    ]
+   },
+   {
+    "locationStop": {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       16.3986,
+       48.1937
+      ]
+     },
+     "properties": {
+      "name": "60201104",
+      "title": "Schlachthausgasse",
+      "municipality": "Wien",
+      "municipalityId": 90000,
+      "type": "stop",
+      "coordName": "WGS84",
+      "attributes": {
+       "rbl": 1374
+      }
+     }
+    },
+    "lines": [
+     {
+      "name": "18",
+      "towards": "Burggasse-Stadthalle",
+      "direction": "H",
+      "richtungsId": "1",
+      "barrierFree": true,
+      "realtimeSupported": true,
+      "trafficjam": false,
+      "type": "ptTram",
+      "departures": {
+       "departure": [
+        {
+         "departureTime": {
+          "countdown": 0
+         },
+         "vehicle": {
+          "name": "18",
+          "towards": "Burggasse-Stadthalle",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptTram"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 7
+         },
+         "vehicle": {
+          "name": "18",
+          "towards": "Burggasse-Stadthalle",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptTram"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 15
+         },
+         "vehicle": {
+          "name": "18",
+          "towards": "Burggasse-Stadthalle",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptTram"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 22
+         },
+         "vehicle": {
+          "name": "18",
+          "towards": "Wien Hauptbahnhof S U",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptTram"
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "refTrafficInfoNames": []
+   },
+   {
+    "locationStop": {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       16.3986,
+       48.1937
+      ]
+     },
+     "properties": {
+      "name": "60201104",
+      "title": "Schlachthausgasse",
+      "municipality": "Wien",
+      "municipalityId": 90000,
+      "type": "stop",
+      "coordName": "WGS84",
+      "attributes": {
+       "rbl": 1375
+      }
+     }
+    },
+    "lines": [
+     {
+      "name": "77A",
+      "towards": "Rennweg",
+      "direction": "H",
+      "richtungsId": "1",
+      "barrierFree": true,
+      "realtimeSupported": true,
+      "trafficjam": false,
+      "type": "ptBusCity",
+      "departures": {
+       "departure": [
+        {
+         "departureTime": {
+          "countdown": 0
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 10
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 20
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "80A",
+      "towards": "Praterstern",
+      "direction": "H",
+      "richtungsId": "1",
+      "barrierFree": true,
+      "realtimeSupported": true,
+      "trafficjam": true,
+      "type": "ptBusCity",
+      "departures": {
+       "departure": [
+        {
+         "departureTime": {
+          "countdown": 2
+         },
+         "vehicle": {
+          "name": "80A",
+          "towards": "Praterstern",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptBusCity"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 12
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 22
+         },
+         "vehicle": {
+          "name": "80A",
+          "towards": "Praterstern",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptBusCity"
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "refTrafficInfoNames": []
+   },
+   {
+    "locationStop": {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       16.3986,
+       48.1937
+      ]
+     },
+     "properties": {
+      "name": "60201104",
+      "title": "Schlachthausgasse",
+      "municipality": "Wien",
+      "municipalityId": 90000,
+      "type": "stop",
+      "coordName": "WGS84",
+      "attributes": {
+       "rbl": 1376
+      }
+     }
+    },
+    "lines": [
+     {
+      "name": "77A",
+      "towards": "Stadlauer Brücke",
+      "direction": "R",
+      "richtungsId": "2",
+      "barrierFree": true,
+      "realtimeSupported": true,
+      "trafficjam": false,
+      "type": "ptBusCity",
+      "departures": {
+       "departure": [
+        {
+         "departureTime": {
+          "countdown": 1
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 11
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 21
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "80A",
+      "towards": "Neu Marx",
+      "direction": "R",
+      "richtungsId": "2",
+      "barrierFree": true,
+      "realtimeSupported": true,
+      "trafficjam": false,
+      "type": "ptBusCity",
+      "departures": {
+       "departure": [
+        {
+         "departureTime": {
+          "countdown": 1
+         },
+         "vehicle": {
+          "name": "80A",
+          "towards": "Neu Marx",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptBusCity"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 11
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 21
+         },
+         "vehicle": {
+          "name": "80A",
+          "towards": "Neu Marx",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptBusCity"
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "refTrafficInfoNames": []
+   },
+   {
+    "locationStop": {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       16.403,
+       48.1911
+      ]
+     },
+     "properties": {
+      "name": "60201460",
+      "title": "Viehmarktgasse",
+      "municipality": "Wien",
+      "municipalityId": 90000,
+      "type": "stop",
+      "coordName": "WGS84",
+      "attributes": {
+       "rbl": 1290
+      }
+     }
+    },
+    "lines": [
+     {
+      "name": "18",
+      "towards": "Schlachthausgasse",
+      "direction": "R",
+      "richtungsId": "2",
+      "barrierFree": true,
+      "realtimeSupported": true,
+      "trafficjam": false,
+      "type": "ptTram",
+      "departures": {
+       "departure": [
+        {
+         "departureTime": {
+          "countdown": 3
+         },
+         "vehicle": {
+          "name": "18",
+          "towards": "Schlachthausgasse",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptTram"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 10
+         },
+         "vehicle": {
+          "name": "18",
+          "towards": "Schlachthausgasse",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptTram"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 18
+         },
+         "vehicle": {
+          "name": "18",
+          "towards": "Schlachthausgasse",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptTram"
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "refTrafficInfoNames": []
+   },
+   {
+    "locationStop": {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       16.403,
+       48.1911
+      ]
+     },
+     "properties": {
+      "name": "60201460",
+      "title": "Viehmarktgasse",
+      "municipality": "Wien",
+      "municipalityId": 90000,
+      "type": "stop",
+      "coordName": "WGS84",
+      "attributes": {
+       "rbl": 1291
+      }
+     }
+    },
+    "lines": [
+     {
+      "name": "18",
+      "towards": "Burggasse-Stadthalle",
+      "direction": "H",
+      "richtungsId": "1",
+      "barrierFree": true,
+      "realtimeSupported": true,
+      "trafficjam": false,
+      "type": "ptTram",
+      "departures": {
+       "departure": [
+        {
+         "departureTime": {
+          "countdown": 4
+         },
+         "vehicle": {
+          "name": "18",
+          "towards": "Burggasse-Stadthalle",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptTram"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 11
+         },
+         "vehicle": {
+          "name": "18",
+          "towards": "Burggasse-Stadthalle",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptTram"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 19
+         },
+         "vehicle": {
+          "name": "18",
+          "towards": "Burggasse-Stadthalle",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptTram"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 22
+         },
+         "vehicle": {
+          "name": "18",
+          "towards": "Wien Hauptbahnhof S U",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptTram"
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "refTrafficInfoNames": []
+   },
+   {
+    "locationStop": {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       16.403,
+       48.1911
+      ]
+     },
+     "properties": {
+      "name": "60201460",
+      "title": "Viehmarktgasse",
+      "municipality": "Wien",
+      "municipalityId": 90000,
+      "type": "stop",
+      "coordName": "WGS84",
+      "attributes": {
+       "rbl": 1292
+      }
+     }
+    },
+    "lines": [
+     {
+      "name": "74A",
+      "towards": "St. Marx/Leberstraße",
+      "direction": "H",
+      "richtungsId": "1",
+      "barrierFree": true,
+      "realtimeSupported": false,
+      "trafficjam": false,
+      "type": "ptBusCity",
+      "departures": {
+       "departure": [
+        {
+         "departureTime": {
+          "countdown": 4
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 11
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 19
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "refTrafficInfoNames": []
+   },
+   {
+    "locationStop": {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       16.3699,
+       48.2003
+      ]
+     },
+     "properties": {
+      "name": "60200627",
+      "title": "Karlsplatz",
+      "municipality": "Wien",
+      "municipalityId": 90000,
+      "type": "stop",
+      "coordName": "WGS84",
+      "attributes": {
+       "rbl": 4101
+      }
+     }
+    },
+    "lines": [
+     {
+      "name": "U1",
+      "towards": "Leopoldau",
+      "direction": "R",
+      "richtungsId": "2",
+      "barrierFree": true,
+      "realtimeSupported": true,
+      "trafficjam": false,
+      "type": "ptMetro",
+      "departures": {
+       "departure": [
+        {
+         "departureTime": {
+          "countdown": 1
+         },
+         "vehicle": {
+          "name": "U1",
+          "towards": "Leopoldau",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptMetro"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 4
+         },
+         "vehicle": {
+          "name": "U1",
+          "towards": "Leopoldau",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptMetro"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 8
+         },
+         "vehicle": {
+          "name": "U1",
+          "towards": "Leopoldau",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptMetro"
+         }
+        }
+       ]
+      },
+      "platform": "1"
+     }
+    ],
+    "refTrafficInfoNames": []
+   },
+   {
+    "locationStop": {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       16.3699,
+       48.2003
+      ]
+     },
+     "properties": {
+      "name": "60200627",
+      "title": "Karlsplatz",
+      "municipality": "Wien",
+      "municipalityId": 90000,
+      "type": "stop",
+      "coordName": "WGS84",
+      "attributes": {
+       "rbl": 4102
+      }
+     }
+    },
+    "lines": [
+     {
+      "name": "U1",
+      "towards": "Alaudagasse",
+      "direction": "R",
+      "richtungsId": "2",
+      "barrierFree": true,
+      "realtimeSupported": true,
+      "trafficjam": false,
+      "type": "ptMetro",
+      "departures": {
+       "departure": [
+        {
+         "departureTime": {
+          "countdown": 0
+         },
+         "vehicle": {
+          "name": "U1",
+          "towards": "Alaudagasse",
+          "direction": "R",
+          "richtungsId": "2",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptMetro"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 3
+         },
+         "vehicle": {
+          "name": "U1",
+          "towards": "Alaudagasse",
+          "direction": "R",
+          "richtungsId": "2",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptMetro"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 7
+         },
+         "vehicle": {
+          "name": "U1",
+          "towards": "Alaudagasse",
+          "direction": "R",
+          "richtungsId": "2",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptMetro"
+         }
+        }
+       ]
+      },
+      "platform": "2"
+     }
+    ],
+    "refTrafficInfoNames": []
+   },
+   {
+    "locationStop": {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       16.3699,
+       48.2003
+      ]
+     },
+     "properties": {
+      "name": "60200627",
+      "title": "Karlsplatz",
+      "municipality": "Wien",
+      "municipalityId": 90000,
+      "type": "stop",
+      "coordName": "WGS84",
+      "attributes": {
+       "rbl": 4201
+      }
+     }
+    },
+    "lines": [
+     {
+      "name": "U2",
+      "towards": "Seestadt",
+      "direction": "R",
+      "richtungsId": "2",
+      "barrierFree": true,
+      "realtimeSupported": true,
+      "trafficjam": false,
+      "type": "ptMetro",
+      "departures": {
+       "departure": [
+        {
+         "departureTime": {
+          "countdown": 2
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 9
+         },
+         "vehicle": {
+          "name": "U2",
+          "towards": "Seestadt",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptMetro"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 16
+         }
+        }
+       ]
+      },
+      "platform": "1"
+     }
+    ],
+    "refTrafficInfoNames": []
+   },
+   {
+    "locationStop": {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       16.3699,
+       48.2003
+      ]
+     },
+     "properties": {
+      "name": "60200627",
+      "title": "Karlsplatz",
+      "municipality": "Wien",
+      "municipalityId": 90000,
+      "type": "stop",
+      "coordName": "WGS84",
+      "attributes": {
+       "rbl": 4202
+      }
+     }
+    },
+    "lines": [
+     {
+      "name": "U2",
+      "towards": "Schottentor",
+      "direction": "R",
+      "richtungsId": "2",
+      "barrierFree": true,
+      "realtimeSupported": true,
+      "trafficjam": false,
+      "type": "ptMetro",
+      "departures": {
+       "departure": [
+        {
+         "departureTime": {
+          "countdown": 5
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 12
+         },
+         "vehicle": {
+          "name": "U2",
+          "towards": "Schottentor",
+          "direction": "R",
+          "richtungsId": "2",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptMetro"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 19
+         }
+        }
+       ]
+      },
+      "platform": "2"
+     }
+    ],
+    "refTrafficInfoNames": []
+   },
+   {
+    "locationStop": {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       16.3699,
+       48.2003
+      ]
+     },
+     "properties": {
+      "name": "60200627",
+      "title": "Karlsplatz",
+      "municipality": "Wien",
+      "municipalityId": 90000,
+      "type": "stop",
+      "coordName": "WGS84",
+      "attributes": {
+       "rbl": 4401
+      }
+     }
+    },
+    "lines": [
+     {
+      "name": "U4",
+      "towards": "Heiligenstadt",
+      "direction": "R",
+      "richtungsId": "2",
+      "barrierFree": true,
+      "realtimeSupported": true,
+      "trafficjam": false,
+      "type": "ptMetro",
+      "departures": {
+       "departure": [
+        {
+         "departureTime": {
+          "countdown": 1
+         },
+         "vehicle": {
+          "name": "U4",
+          "towards": "Heiligenstadt",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptMetro"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 5
+         },
+         "vehicle": {
+          "name": "U4",
+          "towards": "Heiligenstadt",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptMetro"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 10
+         },
+         "vehicle": {
+          "name": "U4",
+          "towards": "Heiligenstadt",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptMetro"
+         }
+        }
+       ]
+      },
+      "platform": "1"
+     }
+    ],
+    "refTrafficInfoNames": []
+   },
+   {
+    "locationStop": {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       16.3699,
+       48.2003
+      ]
+     },
+     "properties": {
+      "name": "60200627",
+      "title": "Karlsplatz",
+      "municipality": "Wien",
+      "municipalityId": 90000,
+      "type": "stop",
+      "coordName": "WGS84",
+      "attributes": {
+       "rbl": 4402
+      }
+     }
+    },
+    "lines": [
+     {
+      "name": "U4",
+      "towards": "Hütteldorf",
+      "direction": "R",
+      "richtungsId": "2",
+      "barrierFree": true,
+      "realtimeSupported": true,
+      "trafficjam": false,
+      "type": "ptMetro",
+      "departures": {
+       "departure": [
+        {
+         "departureTime": {
+          "countdown": 3
+         },
+         "vehicle": {
+          "name": "U4",
+          "towards": "Hütteldorf",
+          "direction": "R",
+          "richtungsId": "2",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptMetro"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 6
+         },
+         "vehicle": {
+          "name": "U4",
+          "towards": "Hütteldorf",
+          "direction": "R",
+          "richtungsId": "2",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptMetro"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 11
+         },
+         "vehicle": {
+          "name": "U4",
+          "towards": "Hütteldorf",
+          "direction": "R",
+          "richtungsId": "2",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptMetro"
+         }
+        }
+       ]
+      },
+      "platform": "2"
+     }
+    ],
+    "refTrafficInfoNames": []
+   },
+   {
+    "locationStop": {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       16.3699,
+       48.2003
+      ]
+     },
+     "properties": {
+      "name": "60200627",
+      "title": "Karlsplatz",
+      "municipality": "Wien",
+      "municipalityId": 90000,
+      "type": "stop",
+      "coordName": "WGS84",
+      "attributes": {
+       "rbl": 5001
+      }
+     }
+    },
+    "lines": [
+     {
+      "name": "1",
+      "towards": "Prater Hauptallee",
+      "direction": "H",
+      "richtungsId": "1",
+      "barrierFree": true,
+      "realtimeSupported": true,
+      "trafficjam": false,
+      "type": "ptTram",
+      "departures": {
+       "departure": [
+        {
+         "departureTime": {
+          "countdown": 2
+         },
+         "vehicle": {
+          "name": "1",
+          "towards": "Prater Hauptallee",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptTram"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 9
+         },
+         "vehicle": {
+          "name": "1",
+          "towards": "Prater Hauptallee",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptTram"
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 17
+         },
+         "vehicle": {
+          "name": "1",
+          "towards": "Prater Hauptallee",
+          "direction": "H",
+          "richtungsId": "1",
+          "barrierFree": true,
+          "foldingRamp": false,
+          "cooling": true,
+          "realtimeSupported": true,
+          "trafficjam": false,
+          "type": "ptTram"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "62",
+      "towards": "Lainz, Wolkersbergenstraße",
+      "direction": "H",
+      "richtungsId": "1",
+      "barrierFree": true,
+      "realtimeSupported": true,
+      "trafficjam": false,
+      "type": "ptTram",
+      "departures": {
+       "departure": [
+        {
+         "departureTime": {
+          "countdown": 6
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 14
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 24
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "refTrafficInfoNames": []
+   },
+   {
+    "locationStop": {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       16.3699,
+       48.2003
+      ]
+     },
+     "properties": {
+      "name": "60200627",
+      "title": "Karlsplatz",
+      "municipality": "Wien",
+      "municipalityId": 90000,
+      "type": "stop",
+      "coordName": "WGS84",
+      "attributes": {
+       "rbl": 5002
+      }
+     }
+    },
+    "lines": [
+     {
+      "name": "WLB",
+      "towards": "Baden Josefsplatz",
+      "direction": "H",
+      "richtungsId": "1",
+      "barrierFree": true,
+      "realtimeSupported": false,
+      "trafficjam": false,
+      "type": "ptTrainS",
+      "departures": {
+       "departure": [
+        {
+         "departureTime": {
+          "countdown": 8
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 23
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "4A",
+      "towards": "Karlsplatz",
+      "direction": "H",
+      "richtungsId": "1",
+      "barrierFree": true,
+      "realtimeSupported": true,
+      "trafficjam": false,
+      "type": "ptBusCity",
+      "departures": {
+       "departure": [
+        {
+         "departureTime": {
+          "countdown": 4
+         }
+        },
+        {
+         "departureTime": {
+          "countdown": 12
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "refTrafficInfoNames": []
+   }
+  ],
+  "trafficInfoCategoryGroups": [
+   {
+    "id": 1,
+    "name": "pt"
+   }
+  ],
+  "trafficInfoCategories": [
+   {
+    "id": 1,
+    "refTrafficInfoCategoryGroupId": 1,
+    "name": "aufzugsinfo",
+    "trafficInfoNameList": "demo-lift-1",
+    "title": "Aufzugsstörungen"
+   },
+   {
+    "id": 2,
+    "refTrafficInfoCategoryGroupId": 1,
+    "name": "stoerungkurz",
+    "trafficInfoNameList": "demo-u3-1",
+    "title": "Störungen kurz"
+   }
+  ],
+  "trafficInfos": [
+   {
+    "refTrafficInfoCategoryId": 2,
+    "name": "demo-u3-1",
+    "priority": "1",
+    "owner": "WL",
+    "title": "U3: Verspätungen",
+    "description": "Wegen eines Polizeieinsatzes kann die Linie U3 derzeit nur unregelmäßig fahren. Bitte rechnen Sie mit längeren Wartezeiten.",
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedStops": [],
+    "status": "active",
+    "time": {
+     "start": "2026-12-10T17:20:00.000+0100"
+    }
+   },
+   {
+    "refTrafficInfoCategoryId": 1,
+    "name": "demo-lift-1",
+    "owner": "WL",
+    "title": "Schlachthausgasse",
+    "description": "Aufzug außer Betrieb: Bahnsteig Richtung Simmering – Straßenniveau Schlachthausgasse.",
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedStops": [
+     4932
+    ],
+    "status": "active",
+    "attributes": {
+     "status": "außer Betrieb",
+     "station": "Schlachthausgasse",
+     "location": "Bahnsteig Richtung Simmering",
+     "reason": "Reparatur",
+     "towards": "Straßenniveau"
+    },
+    "time": {
+     "start": "2026-12-09T08:00:00.000+0100",
+     "end": "2026-12-12T18:00:00.000+0100"
+    }
+   }
+  ]
+ },
+ "message": {
+  "value": "OK",
+  "messageCode": 1,
+  "serverTime": ""
+ }
+}

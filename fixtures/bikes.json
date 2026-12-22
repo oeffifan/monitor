@@ -1,0 +1,57 @@
+[
+ {
+  "id": "d1",
+  "name": "Schlachthausgasse U3",
+  "lat": 48.1941,
+  "lon": 16.3979,
+  "capacity": 20,
+  "bikes": 7,
+  "ebikes": 2,
+  "docks": 12,
+  "renting": true
+ },
+ {
+  "id": "d2",
+  "name": "Viehmarktgasse/Rennweg",
+  "lat": 48.1918,
+  "lon": 16.4021,
+  "capacity": 15,
+  "bikes": 3,
+  "ebikes": 0,
+  "docks": 11,
+  "renting": true
+ },
+ {
+  "id": "d3",
+  "name": "Kardinal-Nagl-Platz",
+  "lat": 48.196,
+  "lon": 16.401,
+  "capacity": 12,
+  "bikes": 0,
+  "ebikes": 0,
+  "docks": 12,
+  "renting": true
+ },
+ {
+  "id": "d4",
+  "name": "Karlsplatz/Resselpark",
+  "lat": 48.1997,
+  "lon": 16.3704,
+  "capacity": 30,
+  "bikes": 12,
+  "ebikes": 4,
+  "docks": 16,
+  "renting": true
+ },
+ {
+  "id": "d5",
+  "name": "Oper/Kärntner Straße",
+  "lat": 48.2018,
+  "lon": 16.369,
+  "capacity": 20,
+  "bikes": 5,
+  "ebikes": 1,
+  "docks": 15,
+  "renting": true
+ }
+]

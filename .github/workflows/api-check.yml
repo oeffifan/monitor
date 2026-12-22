@@ -1,0 +1,43 @@
+name: API-Check
+
+# Prüft täglich live, ob Wiener Linien, nextbike, GeoSphere und basemap.at
+# noch so antworten, wie der Monitor es erwartet. Bei Fehlern wird ein Issue
+# eröffnet (oder kommentiert), das die tägliche Wartung um 8 Uhr aufgreift.
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - name: Live-Check
+        id: check
+        run: node scripts/api-check.js
+      - name: Issue bei Fehler
+        if: failure() && steps.check.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          printf '\n[Workflow-Lauf](%s)\n' "$RUN_URL" >> api-check-report.md
+          gh label create api-check --repo "$REPO" --color D93F0B --description "Automatischer API-Check" 2>/dev/null || true
+          num=$(gh issue list --repo "$REPO" --label api-check --state open --json number --jq '.[0].number')
+          if [ -n "$num" ]; then
+            gh issue comment "$num" --repo "$REPO" --body-file api-check-report.md
+          else
+            gh issue create --repo "$REPO" --label api-check --title "API-Check fehlgeschlagen" --body-file api-check-report.md
+          fi

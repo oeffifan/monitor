@@ -1,0 +1,73 @@
+{
+ "data": {
+  "trafficInfoCategoryGroups": [
+   {
+    "id": 1,
+    "name": "pt"
+   }
+  ],
+  "trafficInfoCategories": [
+   {
+    "id": 1,
+    "refTrafficInfoCategoryGroupId": 1,
+    "name": "aufzugsinfo",
+    "trafficInfoNameList": "demo-lift-1",
+    "title": "Aufzugsstörungen"
+   },
+   {
+    "id": 2,
+    "refTrafficInfoCategoryGroupId": 1,
+    "name": "stoerungkurz",
+    "trafficInfoNameList": "demo-u3-1",
+    "title": "Störungen kurz"
+   }
+  ],
+  "trafficInfos": [
+   {
+    "refTrafficInfoCategoryId": 2,
+    "name": "demo-u3-1",
+    "priority": "1",
+    "owner": "WL",
+    "title": "U3: Verspätungen",
+    "description": "Wegen eines Polizeieinsatzes kann die Linie U3 derzeit nur unregelmäßig fahren. Bitte rechnen Sie mit längeren Wartezeiten.",
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedStops": [],
+    "status": "active",
+    "time": {
+     "start": "2026-12-10T17:20:00.000+0100"
+    }
+   },
+   {
+    "refTrafficInfoCategoryId": 1,
+    "name": "demo-lift-1",
+    "owner": "WL",
+    "title": "Schlachthausgasse",
+    "description": "Aufzug außer Betrieb: Bahnsteig Richtung Simmering – Straßenniveau Schlachthausgasse.",
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedStops": [
+     4932
+    ],
+    "status": "active",
+    "attributes": {
+     "status": "außer Betrieb",
+     "station": "Schlachthausgasse",
+     "location": "Bahnsteig Richtung Simmering",
+     "reason": "Reparatur",
+     "towards": "Straßenniveau"
+    },
+    "time": {
+     "start": "2026-12-09T08:00:00.000+0100",
+     "end": "2026-12-12T18:00:00.000+0100"
+    }
+   }
+  ]
+ },
+ "message": {
+  "value": "OK",
+  "messageCode": 1
+ }
+}
