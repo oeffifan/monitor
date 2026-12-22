@@ -325,3 +325,9 @@ Schrift [Inter](https://rsms.me/inter/) (SIL Open Font License), beide lokal, oh
 WienMobil Rad über den offenen GBFS-Feed von nextbike,
 [WienMobil Auto](https://mobilitaetsdaten.gv.at/daten/standorte-von-carsharing-wm-auto) über Mobilitätsdaten Österreich,
 Wetter von GeoSphere Austria (CC BY 4.0), Karte von [basemap.at](https://basemap.at) (CC BY 4.0).
+
+## Lizenz
+
+Der Code steht unter der [MIT-Lizenz](LICENSE). Ausgenommen sind mitgelieferte Komponenten mit eigener Lizenz:
+[Leaflet](public/vendor/leaflet/LICENSE) (BSD-2-Clause) und die Schrift [Inter](public/fonts/LICENSE-Inter.txt) (SIL OFL 1.1).
+Für die Daten gelten die Bedingungen der jeweiligen Anbieter.

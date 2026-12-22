@@ -1,6 +1,6 @@
 FROM node:22-alpine
 WORKDIR /app
-COPY package.json server.js plan.js ./
+COPY LICENSE package.json server.js plan.js ./
 COPY public ./public
 COPY fixtures ./fixtures
 ENV PORT=8080 NODE_ENV=production
